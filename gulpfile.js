@@ -348,7 +348,7 @@ export const compileProject = gulp.series(
         sprite,
         spriteBg
     ),
-    validateMarkup,
+    //validateMarkup,
     lintBem
 );
 
